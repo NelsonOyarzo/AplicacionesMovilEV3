@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">TCG Tracker</string>
+    <string name="card_name">Nombre de la carta</string>
+    <string name="card_type">Tipo de carta</string>
+    <string name="card_quality">Calidad</string>
+    <string name="card_price">Precio</string>
+    <string name="image_url_optional">URL de imagen (opcional)</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save_card">Guardar</string>
+    <string name="add_card">Agregar carta</string>
+    <string name="empty_list">No hay cartas aún</string>
+    <string name="update_card">Actualizar Carta</string>
+
+    <string-array name="card_types">
+        <item>Creature</item>
+        <item>Spell</item>
+        <item>Land</item>
+        <item>Artifact</item>
+        <item>Enchantment</item>
+        <item>Planeswalker</item>
+    </string-array>
+
+    <string-array name="card_qualities">
+        <item>Mint</item>
+        <item>Near Mint</item>
+        <item>Excellent</item>
+        <item>Good</item>
+        <item>Played</item>
+        <item>Poor</item>
+    </string-array>
+</resources>

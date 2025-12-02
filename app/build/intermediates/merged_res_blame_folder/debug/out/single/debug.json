@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/layout_activity_card_log.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/layout/activity_card_log.xml"
+    },
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/layout_activity_edit_card.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/layout/activity_edit_card.xml"
+    },
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/layout_activity_main.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/drawable_image_placeholder.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/drawable/image_placeholder.xml"
+    },
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/layout_item_card.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/layout/item_card.xml"
+    },
+    {
+        "merged": "com.example.tcgtracker.app-merged_res-71:/layout_activity_add_card.xml.flat",
+        "source": "com.example.tcgtracker.app-main-73:/layout/activity_add_card.xml"
+    }
+]

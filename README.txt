@@ -1,0 +1,1 @@
+Abrir este proyecto en Android Studio, Sync Gradle, Run.
